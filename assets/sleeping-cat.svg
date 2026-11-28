@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <defs>
+    <filter id="outline" x="-20%" y="-30%" width="140%" height="160%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.8" result="d"/>
+      <feFlood flood-color="#f9a8d4"/>
+      <feComposite in2="d" operator="in" result="o"/>
+      <feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- cushion -->
+  <ellipse cx="452" cy="124" rx="100" ry="20" fill="#f472b6"/>
+  <ellipse cx="452" cy="119" rx="92" ry="15" fill="#f9a8d4"/>
+
+  <!-- curled cat -->
+  <g filter="url(#outline)">
+    <ellipse cx="462" cy="98" rx="56" ry="26" fill="#141414">
+      <animate attributeName="ry" values="26;28.5;26" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="98;95.5;98" dur="3s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M512 108 C530 128 440 136 404 118" stroke="#141414" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <ellipse cx="432" cy="116" rx="13" ry="6" fill="#141414"/>
+    <path d="M394 90 L389 66 L407 80Z M411 78 L425 58 L430 82Z" fill="#141414"/>
+    <circle cx="412" cy="98" r="22" fill="#141414"/>
+  </g>
+  <path d="M395 86 L393 73 L402 81Z M414 79 L422 67 L425 81Z" fill="#f9a8d4"/>
+  <path d="M398 99 Q402 103 406 99 M414 97 Q418 101 422 97" stroke="#f9a8d4" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path d="M407 106 L412 106 L409.5 109Z" fill="#f472b6"/>
+  <ellipse cx="398" cy="106" rx="4" ry="2.4" fill="#f472b6" opacity="0.6"/>
+
+  <!-- zzz -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" fill="#ec4899">
+    <text x="0" y="0" font-size="14" opacity="0">z
+      <animateTransform attributeName="transform" type="translate" values="388 70;370 30" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="0" y="0" font-size="18" opacity="0">z
+      <animateTransform attributeName="transform" type="translate" values="388 70;362 22" dur="3s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </text>
+    <text x="0" y="0" font-size="23" opacity="0">Z
+      <animateTransform attributeName="transform" type="translate" values="388 70;352 16" dur="3s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="3s" begin="2s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <text x="450" y="168" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ec4899" letter-spacing="1">thanks for stopping by ♡</text>
+</svg>

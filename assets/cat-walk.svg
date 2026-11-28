@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90">
+  <defs>
+    <filter id="outline" x="-20%" y="-30%" width="140%" height="160%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.6" result="d"/>
+      <feFlood flood-color="#f9a8d4"/>
+      <feComposite in2="d" operator="in" result="o"/>
+      <feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="heart" d="M0 5 C-10 -2 -5 -10 0 -4 C5 -10 10 -2 0 5Z"/>
+  </defs>
+
+  <line x1="10" y1="80" x2="890" y2="80" stroke="#f472b6" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 12" opacity="0.8"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-110 12;920 12" dur="16s" repeatCount="indefinite"/>
+
+    <use href="#heart" x="70" y="10" fill="#ec4899" opacity="0">
+      <animate attributeName="y" values="14;-6" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.5;1" dur="3s" repeatCount="indefinite"/>
+    </use>
+
+    <g filter="url(#outline)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="0.3s" repeatCount="indefinite"/>
+
+        <path d="M18 38 C4 32 6 12 14 6" stroke="#141414" stroke-width="5" fill="none" stroke-linecap="round">
+          <animateTransform attributeName="transform" type="rotate" values="-10 18 38;10 18 38;-10 18 38" dur="1s" repeatCount="indefinite"/>
+        </path>
+
+        <g transform="translate(24 44)"><rect x="-3" y="0" width="6" height="20" rx="3" fill="#141414">
+          <animateTransform attributeName="transform" type="rotate" values="25;-25;25" dur="0.6s" repeatCount="indefinite"/></rect></g>
+        <g transform="translate(31 44)"><rect x="-3" y="0" width="6" height="20" rx="3" fill="#141414">
+          <animateTransform attributeName="transform" type="rotate" values="-25;25;-25" dur="0.6s" repeatCount="indefinite"/></rect></g>
+        <g transform="translate(53 44)"><rect x="-3" y="0" width="6" height="20" rx="3" fill="#141414">
+          <animateTransform attributeName="transform" type="rotate" values="-25;25;-25" dur="0.6s" repeatCount="indefinite"/></rect></g>
+        <g transform="translate(60 44)"><rect x="-3" y="0" width="6" height="20" rx="3" fill="#141414">
+          <animateTransform attributeName="transform" type="rotate" values="25;-25;25" dur="0.6s" repeatCount="indefinite"/></rect></g>
+
+        <ellipse cx="42" cy="40" rx="26" ry="13" fill="#141414"/>
+        <path d="M61 25 L62 9 L71 20Z M69 20 L79 8 L81 25Z" fill="#141414"/>
+        <circle cx="70" cy="30" r="12" fill="#141414"/>
+        <path d="M64 21 L64 14 L68 19Z" fill="#f9a8d4"/>
+        <ellipse cx="75" cy="28" rx="2.2" ry="2.8" fill="#facc15">
+          <animate attributeName="ry" values="2.8;2.8;0.3;2.8" keyTimes="0;0.9;0.95;1" dur="3.5s" repeatCount="indefinite"/>
+        </ellipse>
+        <path d="M80 33 L83 32 L82 35Z" fill="#f472b6"/>
+      </g>
+    </g>
+    <path d="M60 38 Q65 44 70 41" stroke="#ec4899" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
