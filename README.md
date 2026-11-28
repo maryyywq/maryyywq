@@ -14,11 +14,10 @@
 
 ## 🐈‍⬛ About me
 
-- 🐘 Hacking on **PostgreSQL internals** — storage manager, async I/O, page encryption
-- ⚙️ Love **low-level stuff**: memory allocators, schedulers, page replacement, concurrency
-- 🌳 Implementing classic **data structures** from scratch — B-Tree, Red-Black Tree, Radix Trie, LRU-K
-- 🌸 Also building cute things for the browser with **TypeScript**
-- 🐾 Fun fact: I even wrote a [Telegram bot](https://github.com/maryyywq/BlackCatGalleryTelegramBot) that's a gallery of black cats
+- 🐘 Working on **PostgreSQL internals**: the storage manager, asynchronous I/O and transparent page encryption
+- ⚙️ Focused on **systems programming** in C and C++: memory allocation, CPU scheduling, page replacement and concurrency
+- 🌳 Implement core **data structures and algorithms** from scratch, with tests and performance analysis (B-Tree, Red-Black Tree, Radix Trie, LRU-K)
+- 🌐 Also build browser applications in **TypeScript**, such as an ecosystem simulation on Canvas
 
 ## 🎀 Tech stack
 
