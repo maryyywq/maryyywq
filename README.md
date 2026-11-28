@@ -67,10 +67,11 @@
       <img src="https://img.shields.io/badge/C-db2777?style=flat-square&logo=c&logoColor=white" alt="C" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/maryyywq/scheduler-task">⏱️ scheduler-task</a></h3>
-      CPU scheduling simulator — FIFO, Round Robin and MLFQ — with interactive terminal visualization and unit tests.
+      <h3><a href="https://github.com/maryyywq/mini-cpp-compiler">🛠️ mini-cpp-compiler</a></h3>
+      Compiler for a subset of C++ built entirely by hand — scanner, recursive-descent parser, semantic analysis with a symbol tree, and an interpreter with classes, constructors and destructors.
       <br/><br/>
-      <img src="https://img.shields.io/badge/C++-ec4899?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+      <img src="https://img.shields.io/badge/C++11-ec4899?style=flat-square&logo=cplusplus&logoColor=white" alt="C++11" />
+      <img src="https://img.shields.io/badge/compilers-f472b6?style=flat-square" alt="Compilers" />
     </td>
   </tr>
 </table>
@@ -87,6 +88,7 @@
 | [hash-task](https://github.com/maryyywq/hash-task) | Hash table, set and multiset |
 | [LRUK-task](https://github.com/maryyywq/LRUK-task) | LRU-K cache replacement |
 | [page-replacement](https://github.com/maryyywq/page-replacement) | FIFO, LRU and Aging page replacement |
+| [scheduler-task](https://github.com/maryyywq/scheduler-task) | CPU scheduling simulator: FIFO, Round Robin and MLFQ |
 | [concurrency-task](https://github.com/maryyywq/concurrency-task) | Parallel Merge Sort, thread-safe LRU, Round Robin scheduler |
 | [sort-task](https://github.com/maryyywq/sort-task) | Quick Sort, Merge Sort, External Merge Sort |
 | [performance-task](https://github.com/maryyywq/performance-task) | Benchmarks and complexity analysis |
